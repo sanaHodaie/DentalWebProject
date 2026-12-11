@@ -1,0 +1,237 @@
+﻿.booking-banner {
+  position: relative;
+  isolation: isolate;
+  width: min(92%, 1320px);
+  margin: 38px auto 55px;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  min-height: 360px;
+  overflow: hidden;
+  border-radius: 34px;
+  border: 1px solid #d5e8f1;
+  background:
+    radial-gradient(ellipse at 23% 45%, #daedf7 0%, transparent 55%),
+    linear-gradient(115deg, #e4f0f7, #f8fcff);
+  box-shadow:
+    inset 0 1px 0 #fff,
+    0 12px 30px #1e536b0a;
+  color: #15394e;
+}
+.booking-banner::after {
+  content: "";
+  position: absolute;
+  left: 8%;
+  top: -90px;
+  width: 330px;
+  height: 330px;
+  border: 1px solid #fff9;
+  border-radius: 50%;
+  z-index: -1;
+}
+.booking-banner-copy {
+  padding: 42px 12% 42px 0;
+  z-index: 2;
+}
+.booking-banner-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #3b899a;
+  margin-bottom: 12px;
+}
+.booking-banner-eyebrow svg {
+  width: 20px;
+  height: 25px;
+}
+.booking-banner h2 {
+  font-size: clamp(28px, 3.2vw, 44px);
+  line-height: 1.6;
+  font-weight: 900;
+  letter-spacing: -1px;
+  margin: 0 0 10px;
+}
+.booking-banner h2 span {
+  color: #168b9f;
+}
+.booking-banner-copy p {
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0 0 23px;
+  color: #577487;
+}
+.booking-banner-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 23px;
+  background: linear-gradient(110deg, #26a9b8, #08718c);
+  box-shadow: 0 6px 15px #12768a26;
+  border: 1px solid #ffffff50;
+  font-size: 14px;
+  font-weight: 700;
+}
+.booking-banner-button svg {
+  width: 19px;
+  height: 19px;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+}
+.booking-banner-button > span {
+  font-size: 19px;
+  margin-right: 8px;
+}
+.booking-banner-note {
+  display: block;
+  color: #72909f;
+  font-size: 11px;
+  margin-top: 12px;
+}
+.booking-banner-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  height: 350px;
+}
+.booking-banner-art img {
+  position: relative;
+  display: block;
+  width: min(100%, 390px);
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 20px #2c749715);
+  animation: booking-tooth-float 6s ease-in-out infinite;
+}
+.booking-banner-orbit {
+  position: absolute;
+  width: 270px;
+  height: 270px;
+  border: 1px solid #fff9;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffffff69, transparent 70%);
+}
+.booking-banner-spark {
+  position: absolute;
+  left: 21%;
+  top: 20%;
+  font-size: 27px;
+  color: #53aabd;
+  opacity: 0.65;
+}
+@keyframes booking-tooth-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+@media (max-width: 760px) {
+  .hero header .header-booking {
+    display: none;
+  }
+  .hero header .menu {
+    margin-right: auto;
+  }
+  .booking-banner {
+    grid-template-columns: minmax(0, 1fr);
+    margin: 26px auto 36px;
+    border-radius: 27px;
+    min-height: 0;
+  }
+  .booking-banner-copy {
+    padding: 28px 22px 0;
+    text-align: center;
+  }
+  .booking-banner-eyebrow {
+    justify-content: center;
+    font-size: 12px;
+  }
+  .booking-banner h2 {
+    font-size: 30px;
+  }
+  .booking-banner-copy p {
+    font-size: 13px;
+    margin-bottom: 18px;
+  }
+  .booking-banner-note {
+    margin-top: 10px;
+  }
+  .booking-banner-art {
+    height: 245px;
+    margin-top: 5px;
+  }
+  .booking-banner-art img {
+    width: 270px;
+  }
+  .booking-banner-orbit {
+    width: 200px;
+    height: 200px;
+  }
+  .booking-banner-spark {
+    left: 23%;
+    top: 15%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .booking-banner-art img {
+    animation: none;
+  }
+}
+/* The same local clinic photograph ties the booking poster to the hero. */
+.booking-banner {
+  background:
+    linear-gradient(
+      90deg,
+      #173f5552 0%,
+      #173f5540 35%,
+      #12374de8 64%,
+      #12374df5 100%
+    ),
+    url("/images/clinic.webp") center 52% / cover no-repeat;
+  color: #f3fbff;
+  border-color: #aacddc6b;
+  box-shadow:
+    inset 0 1px 0 #ffffff35,
+    0 12px 30px #173f551a;
+}
+.booking-banner::after {
+  border-color: #d3edf52b;
+}
+.booking-banner-eyebrow {
+  color: #a5dce7;
+}
+.booking-banner h2 span {
+  color: #9ce0ed;
+}
+.booking-banner-copy p {
+  color: #d1e5ef;
+}
+.booking-banner-note {
+  color: #accad7;
+}
+.booking-banner-orbit {
+  border-color: #d6f5ff45;
+  background: radial-gradient(circle, #d6f5ff25, transparent 70%);
+}
+.booking-banner-spark {
+  color: #c3f1fa;
+}
+@media (max-width: 760px) {
+  .booking-banner {
+    background:
+      linear-gradient(
+        180deg,
+        #12374df5 0%,
+        #12374de8 42%,
+        #173f5550 76%,
+        #173f557a 100%
+      ),
+      url("/images/clinic.webp") 36% center / cover no-repeat;
+  }
+}

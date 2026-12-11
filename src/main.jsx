@@ -13,3 +13,7 @@ createRoot(document.getElementById("root")).render(
 import "./styles/testimonials.css";
 
 import "./styles/portfolio.css";
+
+import "./styles/booking-banner.css";
+
+import "./styles/footer.css";

@@ -32,6 +32,7 @@ export default function TestimonialsSection() {
   }
   return (
     <section
+      id="testimonials"
       className="testimonials reveal"
       aria-labelledby="testimonials-title"
     >

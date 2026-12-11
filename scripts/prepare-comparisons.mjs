@@ -14,27 +14,30 @@ for (let y = 0; y < info.height; y++)
       r = data[i],
       g = data[i + 1],
       b = data[i + 2];
+    // Include shaded upper side teeth as well as the bright central incisors.
     if (
+      x > info.width * 0.14 &&
+      x < info.width * 0.88 &&
       y > info.height * 0.17 &&
-      y < info.height * 0.62 &&
-      r > 175 &&
-      g > 165 &&
-      b > 140 &&
-      Math.abs(r - g) < 32 &&
-      r - b < 55
+      y < info.height * 0.5 &&
+      r > 100 &&
+      g > 85 &&
+      b > 75 &&
+      Math.abs(r - g) < 55 &&
+      r - b < 70
     ) {
       const amount = Math.max(
         0,
         Math.min(
           1,
-          (g - 165) / 35,
-          (y / info.height - 0.17) / 0.05,
-          (0.62 - y / info.height) / 0.05,
+          (g - 85) / 28,
+          (y / info.height - 0.17) / 0.025,
+          (0.5 - y / info.height) / 0.025,
         ),
       );
-      data[i] = Math.min(255, r + Math.round(4 * amount));
+      data[i] = Math.min(255, r + Math.round(5 * amount));
       data[i + 1] = Math.max(0, g - Math.round(7 * amount));
-      data[i + 2] = Math.max(0, b - Math.round(34 * amount));
+      data[i + 2] = Math.max(0, b - Math.round(38 * amount));
     }
     // The lower incisors are darker in the source, so use a separate tooth-only mask.
     if (

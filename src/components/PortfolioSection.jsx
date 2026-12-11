@@ -2,7 +2,11 @@
 import BeforeAfterSlider from "./BeforeAfterSlider.jsx";
 export default function PortfolioSection() {
   return (
-    <section className="portfolio reveal" aria-labelledby="portfolio-title">
+    <section
+      id="portfolio"
+      className="portfolio reveal"
+      aria-labelledby="portfolio-title"
+    >
       <div className="portfolio-heading">
         <span />
         <h2 id="portfolio-title">تغییر یک لبخند، شروع یک حس خوب</h2>

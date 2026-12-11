@@ -1,6 +1,7 @@
 import React from "react";
 import { useState } from "react";
 import { Tooth } from "./Icons.jsx";
+import { navigation } from "../data/navigation.js";
 export default function Header({ onBook }) {
   const [menu, setMenu] = useState(false);
   return (
@@ -13,28 +14,22 @@ export default function Header({ onBook }) {
         </span>
       </a>
       <nav aria-label="ناوبری اصلی" className={menu ? "open" : ""}>
-        {[
-          "خانه",
-          "خدمات",
-          "درباره ما",
-          "مقالات",
-          "سوالات متداول",
-          "تماس با ما",
-        ].map((x, i) => (
+        {navigation.map((item, i) => (
           <a
             style={{ "--nav-delay": `${i * 65}ms` }}
-            href={
-              "#" +
-              ["home", "services", "about", "articles", "faq", "contact"][i]
-            }
+            href={item.href}
             onClick={() => setMenu(false)}
-            key={x}
+            key={item.href}
           >
-            <span className="nav-label relative inline-block">{x}</span>
+            <span className="nav-label relative inline-block">
+              {item.label}
+            </span>
           </a>
         ))}
       </nav>
-      <button onClick={() => onBook()}>▦ رزرو نوبت آنلاین</button>
+      <button className="header-booking" onClick={() => onBook()}>
+        ▦ رزرو نوبت آنلاین
+      </button>
       <button
         className="menu"
         aria-expanded={menu}

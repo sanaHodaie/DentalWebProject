@@ -40,3 +40,9 @@ Validation: `node scripts/check-render.mjs` verifies server rendering and main c
 `PortfolioSection` and `BeforeAfterSlider` provide keyboard- and touch-operable before/after comparisons. Drag left for the after image and right for the before image. Whitening and orthodontic pictures are illustrative examples, not clinical case records. WebP outputs are in `public/images/{whitening,ortho}-{before,after}.webp`. `scripts/prepare-comparisons.mjs` rebuilds them from local originals.
 
 Orthodontic source generated with the built-in image tool: two vertically stacked, equally framed photorealistic views of the same smiling mouth, crowded teeth above and aligned teeth below, identical lips, camera, lighting and scale, no lettering. Whitening uses the same source photograph with a simulated ivory tint applied to the before teeth.
+
+## Booking banner
+
+`BookingBanner.jsx` and `styles/booking-banner.css` implement the booking poster after testimonials. The button opens the existing demo booking modal. Mobile headers hide only the header booking button. `public/images/booking-tooth.webp` is generated with the built-in image tool and converted to optimized WebP.
+
+Prompt: Premium minimalist 3D dental advertising asset: one glossy white molar floating above a low circular frosted glass pedestal with a subtle teal rim, soft blue clinical lighting, centered, actual transparent background, no text or logos.
