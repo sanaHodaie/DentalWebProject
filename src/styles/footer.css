@@ -508,3 +508,19 @@
     translate: none;
   }
 }
+
+/* Footer navigation must never inherit the mobile header popup surface. */
+.site-footer nav.footer-column,
+.site-footer nav.footer-nav {
+  position: static;
+  inset: auto;
+  width: auto;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  animation: none;
+  backdrop-filter: none;
+}

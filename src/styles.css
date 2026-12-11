@@ -80,13 +80,13 @@ header {
 .brand span {
   @apply text-center;
 }
-nav {
+.hero header nav {
   @apply flex;
   @apply gap-[30px];
   @apply [font-size:15px];
   @apply font-semibold;
 }
-nav a:first-child {
+.hero header nav a:first-child {
   @apply [color:#248c9e];
   @apply pb-[8px];
 }
@@ -386,7 +386,7 @@ form button {
   }
 }
 @media (max-width: 1050px) {
-  nav {
+  .hero header nav {
     @apply gap-[16px];
     @apply [font-size:12px];
   }
@@ -450,7 +450,7 @@ form button {
     @apply [font-size:10px];
     @apply [padding:9px_12px];
   }
-  nav {
+  .hero header nav {
     @apply hidden absolute;
     @apply top-[75px];
     @apply left-[0];
@@ -460,7 +460,7 @@ form button {
     @apply [padding:20px];
     @apply [box-shadow:0_10px_30px_#1235];
   }
-  nav.open {
+  .hero header nav.open {
     @apply grid;
     @apply [grid-template-columns:repeat(2,1fr)];
     @apply [font-size:15px];
@@ -850,16 +850,16 @@ form button {
 header {
   @apply [animation:header-enter_0.7s_ease-out_both];
 }
-nav a {
+.hero header nav a {
   @apply relative;
   @apply [animation:nav-enter_0.6s_var(--nav-delay,0ms)_both];
   @apply [transition:color_0.25s,transform_0.25s];
 }
-nav a:hover {
+.hero header nav a:hover {
   @apply [color:#2498a8];
   @apply [transform:translateY(-2px)];
 }
-nav .nav-label::after {
+.hero header nav .nav-label::after {
   @apply [content:""];
   @apply absolute;
   @apply bottom-[-6px];
@@ -871,8 +871,8 @@ nav .nav-label::after {
   @apply [transform-origin:right];
   @apply [transition:transform_0.25s];
 }
-nav a:first-child .nav-label::after,
-nav a:hover .nav-label::after {
+.hero header nav a:first-child .nav-label::after,
+.hero header nav a:hover .nav-label::after {
   @apply [transform:scaleX(1)];
 }
 .hero aside .feature {
@@ -1867,10 +1867,13 @@ main section {
 }
 
 @keyframes mobile-feature-emphasis {
-  0%, 30%, 100% {
+  0%,
+  30%,
+  100% {
     translate: 0 0;
   }
-  8%, 20% {
+  8%,
+  20% {
     translate: 0 -5px;
     background: #d7efff38;
     border-color: #c7eafc88;
@@ -1880,18 +1883,23 @@ main section {
 }
 
 @theme inline {
-  --animate-clinic-benefit: clinic-benefit 10s ease-in-out var(--benefit-delay, 0s) infinite;
+  --animate-clinic-benefit: clinic-benefit 10s ease-in-out
+    var(--benefit-delay, 0s) infinite;
 }
 
 @keyframes clinic-benefit {
-  8%, 18% {
+  8%,
+  18% {
     translate: 0 -5px;
     background: linear-gradient(145deg, #fff, #b9dbeed9);
     border-color: #b2d8e9;
-    box-shadow: inset 0 1px 0 #fff, 0 9px 22px #164b6c33;
+    box-shadow:
+      inset 0 1px 0 #fff,
+      0 9px 22px #164b6c33;
     text-shadow: 0 0 1px currentColor;
   }
-  26%, 100% {
+  26%,
+  100% {
     translate: 0 0;
   }
 }
