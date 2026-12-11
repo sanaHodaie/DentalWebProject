@@ -19,3 +19,8 @@ import "./styles/booking-banner.css";
 import "./styles/footer.css";
 
 import "./styles/faq.css";
+import "./styles/about-clinic.css";
+
+import "./booking/booking.css";
+
+import "./booking/booking-header.css";

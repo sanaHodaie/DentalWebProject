@@ -46,3 +46,11 @@ Orthodontic source generated with the built-in image tool: two vertically stacke
 `BookingBanner.jsx` and `styles/booking-banner.css` implement the booking poster after testimonials. The button opens the existing demo booking modal. Mobile headers hide only the header booking button. `public/images/booking-tooth.webp` is generated with the built-in image tool and converted to optimized WebP.
 
 Prompt: Premium minimalist 3D dental advertising asset: one glossy white molar floating above a low circular frosted glass pedestal with a subtle teal rim, soft blue clinical lighting, centered, actual transparent background, no text or logos.
+
+## Standalone booking page
+
+Booking actions navigate to `#/booking` (compatible with the GitHub Pages repository path); the landing page is unmounted and no booking popup is rendered. The modular `src/booking/` directory contains the form, custom keyboard-operable dropdown, Persian calendar, result page and date/availability logic.
+
+This is explicitly a local demo, not a clinic appointment backend. The illustrative schedule is Saturday–Wednesday 09:00–17:00 with a lunch gap, Thursday mornings, Friday closed, with a 90-day horizon and 30-minute lead time. Calendar calculations use the Persian calendar and Tehran's current day/time, including at the midnight boundary. Past dates and elapsed times are rejected again at submission. Slots already recorded in the same browser are unavailable. A missing backend means there is no cross-device capacity, SMS, guaranteed concurrency or confirmed clinic appointment.
+
+Only date, time and a locally generated reference are stored in localStorage. Name, phone, visit type and notes are in memory and are not transmitted. The success and error views replace the entire page. Test date boundaries and availability using `node scripts/check-booking.mjs`.
