@@ -20,10 +20,10 @@ export default function HeroSection({ onBook }) {
           <div className="actions">
             <button onClick={() => onBook()}>▦ رزرو نوبت آنلاین</button>
             <a href="#services">
-              مشاهده خدمات{" "}
+              مشاهده خدمات
               <svg viewBox="0 0 20 20" aria-hidden="true">
                 <path
-                  d="m8 5 5 5-5 5"
+                  d="M7 5 L12 10 L7 15"
                   fill="none"
                   stroke="currentColor"
                   strokeWidth="1.7"
