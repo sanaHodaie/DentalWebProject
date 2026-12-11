@@ -17,3 +17,5 @@ import "./styles/portfolio.css";
 import "./styles/booking-banner.css";
 
 import "./styles/footer.css";
+
+import "./styles/faq.css";

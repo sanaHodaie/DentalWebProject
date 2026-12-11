@@ -6,6 +6,7 @@ import PortfolioSection from "./components/PortfolioSection.jsx";
 import BookingBanner from "./components/BookingBanner.jsx";
 import TestimonialsSection from "./components/TestimonialsSection.jsx";
 import WhyClinicSection from "./components/WhyClinicSection.jsx";
+import FaqSection from "./components/FaqSection.jsx";
 import Footer from "./components/Footer.jsx";
 import BookingModal from "./components/BookingModal.jsx";
 import useScrollReveal from "./hooks/useScrollReveal.js";
@@ -22,6 +23,7 @@ export default function App() {
         <WhyClinicSection />
         <PortfolioSection />
         <TestimonialsSection />
+        <FaqSection />
         <BookingBanner onBook={openBooking} />
       </main>
       <Footer />

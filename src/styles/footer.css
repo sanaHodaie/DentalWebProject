@@ -426,3 +426,85 @@
     font-size: 12px;
   }
 }
+/* Individual social-icon motion; the buttons remain placeholders until URLs are supplied. */
+.site-footer .footer-social {
+  transition:
+    background 0.3s,
+    border-color 0.3s,
+    box-shadow 0.3s,
+    translate 0.3s;
+  opacity: 1;
+}
+.site-footer .footer-social:hover {
+  translate: 0 -4px;
+  background: #e3f4ff35;
+  border-color: #c5f1ffb3;
+  box-shadow:
+    0 6px 15px #082a4440,
+    inset 0 1px 0 #ffffff50;
+}
+.site-footer .footer-social-telegram svg {
+  animation: footer-plane 5.4s ease-in-out infinite;
+  transform-origin: center;
+}
+.site-footer .footer-social-instagram svg {
+  animation: footer-camera 5.4s 1.8s ease-in-out infinite;
+  transform-origin: center;
+}
+.site-footer .footer-social-linkedin svg {
+  animation: footer-linkedin 5.4s 3.6s ease-in-out infinite;
+  transform-origin: center;
+}
+.site-footer .footer-social:hover svg {
+  animation-play-state: paused;
+}
+@keyframes footer-plane {
+  0%,
+  35%,
+  100% {
+    transform: translate(0, 0) rotate(0);
+  }
+  12% {
+    transform: translate(2px, -2px) rotate(-8deg);
+  }
+  24% {
+    transform: translate(0, -1px) rotate(3deg);
+  }
+}
+@keyframes footer-camera {
+  0%,
+  35%,
+  100% {
+    transform: scale(1) rotate(0);
+  }
+  12% {
+    transform: scale(1.09) rotate(-6deg);
+  }
+  24% {
+    transform: scale(1.04) rotate(4deg);
+  }
+}
+@keyframes footer-linkedin {
+  0%,
+  35%,
+  100% {
+    transform: translateY(0);
+  }
+  12% {
+    transform: translateY(-3px);
+  }
+  24% {
+    transform: translateY(1px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-footer .footer-social svg {
+    animation: none;
+  }
+  .site-footer .footer-social {
+    transition: none;
+  }
+  .site-footer .footer-social:hover {
+    translate: none;
+  }
+}

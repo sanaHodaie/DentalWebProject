@@ -1,6 +1,6 @@
 ﻿import React from "react";
 import { Tooth } from "./Icons.jsx";
-import { navigation } from "../data/navigation.js";
+import { footerNavigation } from "../data/navigation.js";
 function SocialIcon({ name }) {
   return (
     <svg
@@ -24,8 +24,11 @@ function SocialIcon({ name }) {
         </>
       ) : (
         <>
-          <path d="M5 9v11M10 20V9h4v2c2-4 7-2 7 2v7M14 13v7" />
-          <circle cx="5" cy="4" r="1.5" fill="currentColor" stroke="none" />
+          <path
+            fill="currentColor"
+            stroke="none"
+            d="M4.6 3.2a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2ZM2.8 9h3.6v12H2.8V9Zm6 0h3.5v1.6h.1c.5-1 1.7-1.9 3.5-1.9 3.8 0 4.5 2.5 4.5 5.7V21h-3.6v-5.8c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1V21H8.8V9Z"
+          />
         </>
       )}
     </svg>
@@ -69,7 +72,7 @@ export default function Footer() {
         </div>
         <nav className="footer-nav" aria-label="لینک‌های فوتر">
           <h3>دسترسی سریع</h3>
-          {navigation.map((item) => (
+          {footerNavigation.map((item) => (
             <a href={item.href} key={item.href}>
               {item.label}
             </a>
@@ -120,7 +123,7 @@ export default function Footer() {
             ].map(([name, label]) => (
               <button
                 type="button"
-                className="footer-social"
+                className={`footer-social footer-social-${name}`}
                 key={name}
                 disabled
                 aria-label={`${label} — آدرس به‌زودی اضافه می‌شود`}
