@@ -1741,7 +1741,8 @@ main section {
 .about-clinic-copy {
   position: relative;
   width: 55%;
-  padding: clamp(12px, 1.65vw, 24px) clamp(16px, 2vw, 30px) clamp(12px, 1.65vw, 24px) 0;
+  padding: clamp(12px, 1.65vw, 24px) clamp(16px, 2vw, 30px)
+    clamp(12px, 1.65vw, 24px) 0;
 }
 .about-eyebrow {
   display: flex;
@@ -1881,5 +1882,128 @@ main section {
     grid-template-columns: minmax(90px, 130px) auto;
     justify-content: center;
     column-gap: 16px;
+  }
+}
+/* About section interaction and a balanced, self-contained doctor card. */
+.about,
+.about * {
+  -webkit-user-select: none;
+  user-select: none;
+}
+.about img {
+  -webkit-user-drag: none;
+}
+.about .about-profile {
+  grid-template-columns: minmax(100px, 42%) minmax(0, 1fr);
+  grid-template-areas: "portrait profile" "experience experience";
+  gap: 18px 14px;
+  align-self: stretch;
+  align-content: center;
+  padding: clamp(18px, 2vw, 28px);
+  box-shadow: inset 0 1px 0 #ffffffb3;
+}
+.about .about-portrait {
+  width: 100%;
+  max-width: 150px;
+  aspect-ratio: 1;
+  align-self: center;
+  justify-self: center;
+  border: 3px solid #ffffffcc;
+  box-shadow: 0 7px 20px #335e7912;
+}
+.about .about-portrait img {
+  object-fit: cover;
+  object-position: center 8%;
+  scale: 1.12;
+  transform-origin: center top;
+}
+.about .about-profile-copy {
+  min-width: 0;
+  text-align: right;
+}
+.about .about-profile h3 {
+  font-size: clamp(16px, 1.5vw, 22px);
+  line-height: 1.6;
+  margin: 0 0 5px;
+}
+.about .about-profile-copy p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.9;
+  color: #35566b;
+}
+.about .about-tooth {
+  font-size: inherit;
+  line-height: 1;
+  margin: 0 0 8px;
+}
+.about .about-experience {
+  display: flex;
+  justify-content: center;
+  justify-self: stretch;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 15px;
+  gap: 9px;
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: normal;
+  text-align: center;
+}
+.about .about-experience span {
+  font-size: inherit;
+  line-height: inherit;
+}
+.about .about-experience bdi {
+  font-size: 18px;
+  font-weight: 800;
+  vertical-align: middle;
+  margin-inline-end: 4px;
+}
+.about .about-experience svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+}
+@media (min-width: 821px) and (max-width: 1100px) {
+  .about {
+    grid-template-columns: minmax(0, 1.8fr) minmax(260px, 1fr);
+  }
+  .about .about-profile {
+    padding: 18px 14px;
+    gap: 14px 10px;
+  }
+  .about .about-profile h3 {
+    font-size: 16px;
+  }
+  .about .about-profile-copy p {
+    font-size: 12px;
+  }
+}
+@media (max-width: 820px) {
+  .about .about-profile {
+    width: 100%;
+    grid-template-columns: minmax(100px, 130px) minmax(0, 210px);
+    justify-content: center;
+    padding: 22px;
+  }
+  .about .about-experience {
+    max-width: 355px;
+    justify-self: center;
+  }
+}
+@media (max-width: 380px) {
+  .about .about-profile {
+    padding: 18px 14px;
+    grid-template-columns: 95px minmax(0, 1fr);
+    gap: 14px 10px;
+  }
+  .about .about-profile h3 {
+    font-size: 15px;
+  }
+  .about .about-profile-copy p {
+    font-size: 12px;
   }
 }
