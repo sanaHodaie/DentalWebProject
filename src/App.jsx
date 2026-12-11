@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import HeroSection from "./components/HeroSection.jsx";
 import ServicesSection from "./components/ServicesSection.jsx";
 import AboutSection from "./components/AboutSection.jsx";
+import WhyClinicSection from "./components/WhyClinicSection.jsx";
 import ArticlesSection from "./components/ArticlesSection.jsx";
 import FaqSection from "./components/FaqSection.jsx";
 import Footer from "./components/Footer.jsx";
@@ -17,6 +18,7 @@ export default function App() {
       <main>
         <ServicesSection />
         <AboutSection onBook={openBooking} />
+        <WhyClinicSection />
         <ArticlesSection />
         <FaqSection />
         <Footer onBook={openBooking} />
