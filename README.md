@@ -34,3 +34,9 @@ The latest supplied screenshot supersedes the earlier Iranian-face preference. B
 `src/App.jsx` composes the page and owns booking visibility. Page sections, header, booking modal, service cards and shared icons live in `src/components/`. Service content lives in `src/data/services.js`; scroll reveal behavior lives in `src/hooks/useScrollReveal.js`. Shared responsive styles remain in `src/styles.css`.
 
 Validation: `node scripts/check-render.mjs` verifies server rendering and main content; `npm run build` produces the production bundle.
+
+## Interactive comparison examples
+
+`PortfolioSection` and `BeforeAfterSlider` provide keyboard- and touch-operable before/after comparisons. Drag left for the after image and right for the before image. Whitening and orthodontic pictures are illustrative examples, not clinical case records. WebP outputs are in `public/images/{whitening,ortho}-{before,after}.webp`. `scripts/prepare-comparisons.mjs` rebuilds them from local originals.
+
+Orthodontic source generated with the built-in image tool: two vertically stacked, equally framed photorealistic views of the same smiling mouth, crowded teeth above and aligned teeth below, identical lips, camera, lighting and scale, no lettering. Whitening uses the same source photograph with a simulated ivory tint applied to the before teeth.
