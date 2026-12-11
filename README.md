@@ -10,7 +10,7 @@ npm run dev
 npm run build
 ```
 
-`src/main.jsx` mounts React; `src/App.jsx` contains the page; `src/styles.css` contains responsive layouts and motion. App.jsx is a conventional component filename, not a React requirement.
+`src/main.jsx` mounts React; `src/App.jsx` contains the page; `src/styles.css` uses Tailwind utilities for layout and includes custom responsive styles and motion. App.jsx is a conventional component filename, not a React requirement.
 
 Optimized WebP assets live in `public/images/`. Original PNG files remain locally in `assets/originals/` (ignored by Git). Run `node scripts/optimize-images.mjs` to regenerate the WebP files from the originals. The doctor is loaded with high priority; service images are lazy loaded with explicit dimensions. Reduced motion preferences are respected.
 

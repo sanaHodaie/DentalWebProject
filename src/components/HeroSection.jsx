@@ -50,7 +50,11 @@ export default function HeroSection({ onBook }) {
             [1, "تجهیزات", "پیشرفته"],
             [2, "محیط آرام", "و بهداشتی"],
           ].map(([a, b, c]) => (
-            <div className={`feature feature-${a}`} key={b}>
+            <div
+              className={`feature feature-${a}`}
+              style={{ "--feature-index": a }}
+              key={b}
+            >
               <span className="feature-icon">
                 <FeatureIcon type={a} />
               </span>

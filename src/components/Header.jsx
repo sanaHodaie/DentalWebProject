@@ -30,7 +30,7 @@ export default function Header({ onBook }) {
             onClick={() => setMenu(false)}
             key={x}
           >
-            {x}
+            <span className="nav-label relative inline-block">{x}</span>
           </a>
         ))}
       </nav>
