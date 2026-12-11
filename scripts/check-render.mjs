@@ -7,6 +7,7 @@ const file = new URL("./app-check.cjs", import.meta.url);
 await build({
   entryPoints: ["src/App.jsx"],
   bundle: true,
+  define: { "import.meta.env.BASE_URL": JSON.stringify("./") },
   platform: "node",
   format: "cjs",
   external: ["react"],

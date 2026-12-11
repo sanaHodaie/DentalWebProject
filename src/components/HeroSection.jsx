@@ -40,7 +40,7 @@ export default function HeroSection({ onBook }) {
             height="900"
             fetchPriority="high"
             decoding="async"
-            src="/images/doctor.webp"
+            src={`${import.meta.env.BASE_URL}images/doctor.webp`}
             alt="پزشک کلینیک دندانپزشکی"
           />
         </div>

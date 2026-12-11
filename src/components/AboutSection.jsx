@@ -7,7 +7,7 @@ export default function AboutSection({ onBook }) {
       <article className="about-clinic">
         <img
           className="about-clinic-photo"
-          src="/images/about-clinic.webp"
+          src={`${import.meta.env.BASE_URL}images/about-clinic.webp`}
           width="900"
           height="600"
           alt="اتاق درمان کلینیک با صندلی دندانپزشکی آبی"
@@ -44,7 +44,7 @@ export default function AboutSection({ onBook }) {
       <aside className="about-profile" aria-labelledby="about-doctor">
         <div className="about-portrait">
           <img
-            src="/images/doctor.webp"
+            src={`${import.meta.env.BASE_URL}images/doctor.webp`}
             width="700"
             height="900"
             alt="دکتر سارا حسینی"

@@ -17,15 +17,15 @@ export default function PortfolioSection() {
         <BeforeAfterSlider
           id="orthodontics-comparison"
           title="ارتودنسی دندان"
-          before="/images/ortho-before.webp"
-          after="/images/ortho-after.webp"
+          before={`${import.meta.env.BASE_URL}images/ortho-before.webp`}
+          after={`${import.meta.env.BASE_URL}images/ortho-after.webp`}
           description="مرتب‌شدن دندان‌ها و هماهنگی لبخند"
         />
         <BeforeAfterSlider
           id="whitening-comparison"
           title="بلیچینگ و سفید کردن دندان"
-          before="/images/whitening-before.webp"
-          after="/images/whitening-after.webp"
+          before={`${import.meta.env.BASE_URL}images/whitening-before.webp`}
+          after={`${import.meta.env.BASE_URL}images/whitening-after.webp`}
           description="لبخندی روشن‌تر با رنگ طبیعی دندان"
         />
       </div>

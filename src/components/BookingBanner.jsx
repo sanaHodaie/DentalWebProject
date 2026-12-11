@@ -35,7 +35,7 @@ export default function BookingBanner({ onBook }) {
       <div className="booking-banner-art" aria-hidden="true">
         <div className="booking-banner-orbit" />
         <img
-          src="/images/booking-tooth.webp"
+          src={`${import.meta.env.BASE_URL}images/booking-tooth.webp`}
           width="650"
           height="650"
           alt=""

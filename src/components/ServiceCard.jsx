@@ -12,7 +12,7 @@ export default function ServiceCard({ service, index }) {
         height="520"
         loading="lazy"
         decoding="async"
-        src={`/images/${service.image}.webp`}
+        src={`${import.meta.env.BASE_URL}images/${service.image}.webp`}
         alt={service.title}
       />
       <div>
