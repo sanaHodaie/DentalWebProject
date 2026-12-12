@@ -1,4 +1,5 @@
-﻿import React, { useEffect, useState } from "react";
+import { readSession } from "../account/storage.js";
+import React, { useEffect, useState } from "react";
 import { Tooth } from "../components/Icons.jsx";
 import { services } from "../data/services.js";
 import PersianCalendar from "./PersianCalendar.jsx";
@@ -23,8 +24,8 @@ export default function BookingPage() {
     [time, setTime] = useState(""),
     [service, setService] = useState(""),
     [visit, setVisit] = useState("first"),
-    [name, setName] = useState(""),
-    [phone, setPhone] = useState(""),
+    [name, setName] = useState(() => readSession()?.name || ""),
+    [phone, setPhone] = useState(() => readSession()?.phone || ""),
     [notes, setNotes] = useState(""),
     [errors, setErrors] = useState({}),
     [result, setResult] = useState(null);
@@ -101,7 +102,17 @@ export default function BookingPage() {
         return;
       }
       const reference = "LN-" + crypto.randomUUID().slice(0, 8).toUpperCase();
-      const record = { date: dateKey(date), time, reference };
+      const record = {
+        date: dateKey(date),
+        time,
+        reference,
+        ...(readSession()
+          ? {
+              owner: readSession().id,
+              service: services.find((s) => s.image === service).title,
+            }
+          : {}),
+      };
       localStorage.setItem(BOOKING_KEY, JSON.stringify([...latest, record]));
       setBookings([...latest, record]);
       setResult({

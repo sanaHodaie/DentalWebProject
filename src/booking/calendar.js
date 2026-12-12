@@ -102,7 +102,10 @@ export function slotsFor(date, bookings = [], now = new Date()) {
         key === dateKey(clock.today) &&
         Number(time.slice(0, 2)) * 60 + Number(time.slice(3)) <=
           clock.minutes + 30
-      ) && !bookings.some((b) => b.date === key && b.time === time),
+      ) &&
+      !bookings.some(
+        (b) => b.status !== "cancelled" && b.date === key && b.time === time,
+      ),
   }));
 }
 export function readBookings() {

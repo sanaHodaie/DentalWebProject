@@ -54,3 +54,17 @@ Booking actions navigate to `#/booking` (compatible with the GitHub Pages reposi
 This is explicitly a local demo, not a clinic appointment backend. The illustrative schedule is Saturday–Wednesday 09:00–17:00 with a lunch gap, Thursday mornings, Friday closed, with a 90-day horizon and 30-minute lead time. Calendar calculations use the Persian calendar and Tehran's current day/time, including at the midnight boundary. Past dates and elapsed times are rejected again at submission. Slots already recorded in the same browser are unavailable. A missing backend means there is no cross-device capacity, SMS, guaranteed concurrency or confirmed clinic appointment.
 
 Only date, time and a locally generated reference are stored in localStorage. Name, phone, visit type and notes are in memory and are not transmitted. The success and error views replace the entire page. Test date boundaries and availability using `node scripts/check-booking.mjs`.
+
+## Demo account area
+
+`#/account` provides a styled local demo login and dashboard. It does NOT authenticate phone ownership or provide secure authorization. Do not use it as a production identity system. Session-only name and phone data remain in sessionStorage. Local appointments created while logged in carry a demo owner identifier and service title; guest records are not claimed. Cancelling marks an owned appointment as cancelled (preserving history) and frees its local slot. One locally stored review per demo identity can be rated, edited or removed. Reviews are not publicly published. A real shared booking history and trusted reviews require server-side authentication and authorization.
+
+## Account smile poster
+
+The account banner uses `public/images/account-smile.webp`, generated with the built-in image tool. Prompt: wide photorealistic dental clinic campaign, attractive adult woman with chestnut brown hair and a confident natural white smile on the left third, ivory blouse, softly blurred blue/teal dental office; right half dissolves into pale ice-blue mist for live right-aligned website copy, no text or logos. The source remains locally in `assets/originals/account-smile.png`; the WebP uses width 1600 and quality 87. CSS overlays provide the gradual haze and mobile text readability.
+
+## Internal navigation and clinic posters
+
+About and contact pages retain the full site header and footer. Active navigation follows the current internal route or visible landing-page section; its underline uses the shared burnt-orange accent. `ClinicPoster` provides reusable continuous-image banners with a masked glass blur behind copy, including mirrored layouts and mobile adaptation.
+
+Generated with the built-in image tool using the original `about-clinic.webp` as the room-design reference: `public/images/clinic-angle-right.webp` shows a new angle with the blue dental unit on the right and pale space to the left; `public/images/clinic-angle-lounge.webp` shows the room from the opposite side, with the chair on the left and sunlit windows. Prompts preserve blue-gray cabinetry, marble counter, round lamp and green plants; both request realistic cool daylight, no people, no text and no watermark. These are illustrative images, not verified photographs of an actual clinic.

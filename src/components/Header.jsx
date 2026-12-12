@@ -1,9 +1,11 @@
 import React from "react";
 import { useState } from "react";
 import { Tooth } from "./Icons.jsx";
+import useActiveNavigation from "../hooks/useActiveNavigation.js";
 import { navigation } from "../data/navigation.js";
 export default function Header({ onBook }) {
   const [menu, setMenu] = useState(false);
+  const active = useActiveNavigation();
   return (
     <header>
       <a className="brand" href="#home">
@@ -18,6 +20,8 @@ export default function Header({ onBook }) {
           <a
             style={{ "--nav-delay": `${i * 65}ms` }}
             href={item.href}
+            aria-current={active === item.href ? "page" : undefined}
+            className={active === item.href ? "nav-active" : undefined}
             onClick={() => setMenu(false)}
             key={item.href}
           >
@@ -27,9 +31,24 @@ export default function Header({ onBook }) {
           </a>
         ))}
       </nav>
-      <button className="header-booking" onClick={() => onBook()}>
-        ▦ رزرو نوبت آنلاین
-      </button>
+      <div className="header-actions">
+        <a className="header-account" href="#/account">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.7"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 21v-2a8 8 0 0 1 16 0v2" />
+          </svg>
+          <span>حساب کاربری</span>
+        </a>
+        <button className="header-booking" onClick={() => onBook()}>
+          ▦ رزرو نوبت آنلاین
+        </button>
+      </div>
       <button
         className="menu"
         aria-expanded={menu}

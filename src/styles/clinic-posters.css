@@ -1,0 +1,223 @@
+﻿.hero.about-site-header,
+.hero.contact-site-header {
+  background: transparent;
+  padding: 16px 3.5% 12px;
+}
+.hero header nav a.nav-active,
+.hero header nav a:hover {
+  color: var(--accent-action, #bf512f);
+}
+.hero header nav .nav-label::after {
+  background: var(--accent-action, #bf512f);
+}
+.hero header nav a.nav-active {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.clinic-poster {
+  position: relative;
+  isolation: isolate;
+  width: min(92%, 1320px);
+  min-height: 385px;
+  margin: 40px auto;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid #dceaf2;
+  border-radius: 30px;
+  background: #dcebf3;
+  color: #193e53;
+}
+.clinic-poster-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: -3;
+}
+.clinic-poster::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  backdrop-filter: blur(13px);
+  -webkit-backdrop-filter: blur(13px);
+  mask-image: linear-gradient(90deg, transparent 22%, #0004 40%, #000 65%);
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent 22%,
+    #0004 40%,
+    #000 65%
+  );
+}
+.clinic-poster::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    transparent 15%,
+    #dcebf32b 32%,
+    #dcebf3c9 55%,
+    #dcebf3ed 100%
+  );
+}
+.clinic-poster-copy {
+  width: 58%;
+  padding: 35px 5% 35px 20px;
+  position: relative;
+}
+.clinic-poster h1 {
+  font-size: clamp(31px, 3.8vw, 48px);
+  font-weight: 900;
+  line-height: 1.55;
+  letter-spacing: -0.8px;
+  margin: 8px 0 15px;
+}
+.clinic-poster h2 {
+  font-size: clamp(26px, 3vw, 38px);
+  font-weight: 900;
+  line-height: 1.6;
+  margin: 8px 0 15px;
+}
+.clinic-poster-copy > p {
+  font-size: 14px;
+  line-height: 2;
+  color: #42687e;
+  margin: 0 0 23px;
+}
+.clinic-poster-breadcrumb {
+  display: block;
+  color: #6a8da2;
+  font-size: 11px;
+  margin-bottom: 20px;
+}
+.clinic-poster.image-right {
+  direction: ltr;
+}
+.clinic-poster.image-right .clinic-poster-copy {
+  direction: rtl;
+  padding: 35px 20px 35px 5%;
+}
+.clinic-poster.image-right::before {
+  mask-image: linear-gradient(90deg, #000 35%, #0004 60%, transparent 78%);
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    #000 35%,
+    #0004 60%,
+    transparent 78%
+  );
+}
+.clinic-poster.image-right::after {
+  background: linear-gradient(
+    90deg,
+    #dcebf3ed 0%,
+    #dcebf3c9 45%,
+    #dcebf32b 68%,
+    transparent 85%
+  );
+}
+.contact-methods {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  width: min(90%, 1200px);
+  margin: 40px auto;
+}
+.contact-methods article {
+  padding: 27px;
+  border: 1px solid #dceaf2;
+  border-radius: 22px;
+  background: #ffffffa8;
+}
+.contact-methods article > span {
+  display: block;
+  color: #bf512f;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+.contact-methods h2 {
+  font-size: 20px;
+  color: #234a60;
+  margin-bottom: 12px;
+}
+.contact-methods p {
+  font-size: 13px;
+  line-height: 2;
+  color: #6c8a9c;
+  margin-bottom: 18px;
+}
+.contact-methods article > a {
+  font-size: 12px;
+  color: #a94e31;
+}
+.contact-data-note {
+  width: min(90%, 1000px);
+  margin: 25px auto;
+  font-size: 11px;
+  line-height: 2;
+  text-align: center;
+  color: #8aa0ad;
+}
+@media (max-width: 760px) {
+  .clinic-poster {
+    min-height: 510px;
+    align-items: flex-end;
+    margin: 25px auto;
+    border-radius: 25px;
+  }
+  .clinic-poster-copy,
+  .clinic-poster.image-right .clinic-poster-copy {
+    width: 100%;
+    padding: 205px 23px 27px;
+  }
+  .clinic-poster-photo {
+    object-position: 24% top;
+  }
+  .clinic-poster.image-right .clinic-poster-photo {
+    object-position: 78% top;
+  }
+  .clinic-poster::before,
+  .clinic-poster.image-right::before {
+    mask-image: linear-gradient(180deg, transparent 10%, #0004 30%, #000 60%);
+    -webkit-mask-image: linear-gradient(
+      180deg,
+      transparent 10%,
+      #0004 30%,
+      #000 60%
+    );
+  }
+  .clinic-poster::after,
+  .clinic-poster.image-right::after {
+    background: linear-gradient(
+      180deg,
+      transparent 6%,
+      #dcebf340 27%,
+      #dcebf3d9 52%,
+      #dcebf3f5 80%
+    );
+  }
+  .clinic-poster h1 {
+    font-size: 32px;
+  }
+  .clinic-poster h2 {
+    font-size: 28px;
+  }
+  .clinic-poster-copy > p {
+    font-size: 13px;
+  }
+  .contact-methods {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+    margin: 25px auto;
+  }
+  .contact-methods article {
+    padding: 24px;
+  }
+  .clinic-poster-breadcrumb {
+    margin-bottom: 13px;
+  }
+}

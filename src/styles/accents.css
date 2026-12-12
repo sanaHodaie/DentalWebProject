@@ -1,0 +1,157 @@
+﻿/* Shared warm accent: primary actions, selections and small visual highlights. */
+:root {
+  --accent-peach: #e89569;
+  --accent-action: #bf512f;
+  --accent-action-hover: #a94225;
+  --accent-soft: #f7e5d9;
+  --accent-ink: #923d23;
+  --accent-ring: #e8956938;
+}
+.hero .actions button,
+.hero header .header-booking,
+.booking-banner-button,
+.account-primary,
+.account-banner .account-primary,
+.booking-primary {
+  background: linear-gradient(110deg, #c95d38, var(--accent-action));
+  color: #fff;
+  border-color: #efb49a7a;
+  box-shadow: 0 5px 16px #9d432526;
+}
+.hero .actions button:hover,
+.hero header .header-booking:hover,
+.booking-banner-button:hover,
+.account-primary:hover,
+.account-banner .account-primary:hover,
+.booking-primary:hover {
+  background: linear-gradient(
+    110deg,
+    var(--accent-action),
+    var(--accent-action-hover)
+  );
+  box-shadow: 0 7px 20px #9d432532;
+}
+.hero header .header-account:hover,
+.hero header .header-account:focus-visible {
+  background: var(--accent-action);
+  border-color: var(--accent-action);
+  color: #fff;
+  box-shadow: 0 4px 12px #9d432526;
+}
+.booking-calendar-grid button.selected,
+.booking-calendar-grid button.selected:hover,
+.booking-slot-grid button.selected,
+.booking-slot-grid button.selected:hover {
+  background: var(--accent-soft);
+  color: #173c52;
+  border-color: var(--accent-peach);
+  box-shadow: 0 0 0 2px #e895691a;
+  font-weight: 800;
+}
+.booking-calendar-grid button[aria-current="date"]:not(.selected) {
+  color: var(--accent-ink);
+  border-color: #e8956980;
+}
+.booking-select-options li[aria-selected="true"] {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+}
+.booking-progress li.current {
+  color: var(--accent-ink);
+}
+.booking-progress li.current .booking-step-number {
+  background: var(--accent-action);
+  border-color: var(--accent-action);
+  color: #fff;
+  box-shadow: 0 0 0 4px var(--accent-ring);
+}
+.account-status.upcoming {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  border: 1px solid #e8956940;
+}
+.account-sidebar [role="tab"][aria-selected="true"] {
+  background: #f7e5d980;
+  color: var(--accent-ink);
+  box-shadow: inset -3px 0 0 var(--accent-peach);
+}
+.account-banner-kicker {
+  border-color: #e8956966;
+  color: var(--accent-ink);
+  background: #fff7f0a8;
+}
+.account-banner::after {
+  box-shadow:
+    inset 0 1px 0 #ffffff8c,
+    inset 0 -3px 0 #e8956966;
+}
+.account-banner-ring {
+  border-color: #e8956980;
+}
+.account-banner-star {
+  color: var(--accent-peach);
+}
+.booking-banner-spark {
+  color: #f4bc9e;
+}
+.booking-banner-orbit {
+  border-color: #e8956970;
+}
+.booking-banner::after {
+  border-color: #e8956940;
+}
+.testimonials-quote {
+  color: #bf694a;
+}
+.testimonials-controls button:hover {
+  color: var(--accent-ink);
+  background: var(--accent-soft);
+  border-color: #e8956970;
+}
+.review-account-link:hover,
+.footer-consult:hover {
+  color: var(--accent-peach);
+}
+.services .card:hover .service-arrow {
+  background: var(--accent-action);
+  color: #fff;
+  border-color: #efb49a;
+}
+.comparison-divider > span {
+  border-color: #fff;
+  background: #fff7f0f2;
+  color: var(--accent-action);
+  box-shadow: 0 3px 14px #9d43252b;
+}
+.comparison-divider i {
+  background: var(--accent-peach);
+}
+.comparison-stage:focus-within .comparison-divider > span {
+  box-shadow: 0 0 0 4px var(--accent-ring);
+}
+.faq-item.is-open {
+  border-color: #e8956970;
+  box-shadow: 0 6px 20px #9d43250a;
+}
+.faq-item.is-open .faq-toggle {
+  background: var(--accent-soft);
+  border-color: #e8956980;
+}
+.faq-item.is-open .faq-toggle::before,
+.faq-item.is-open .faq-toggle::after {
+  background: var(--accent-ink);
+}
+.site-footer .footer-nav a:hover,
+.site-footer .footer-column a:hover {
+  color: #f4bc9e;
+}
+.site-footer .footer-social:hover {
+  background: #e8956926;
+  border-color: #e89569a6;
+  color: #ffdbc8;
+}
+.booking-page :focus-visible,
+.account-login :focus-visible,
+.account-dashboard :focus-visible {
+  outline-color: var(--accent-action);
+}

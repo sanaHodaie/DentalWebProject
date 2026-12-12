@@ -43,6 +43,9 @@ export default function TestimonialsSection() {
         <h2 id="testimonials-title">نظر بیماران ما</h2>
         <p>تجربه افرادی که به ما اعتماد کرده‌اند</p>
         <span className="testimonials-demo">نظرات نمونه برای نمایش طراحی</span>
+        <a className="review-account-link" href="#/account">
+          ثبت نظر و مشاهده نوبت‌ها ←
+        </a>
         <div className="testimonials-controls">
           <button
             type="button"

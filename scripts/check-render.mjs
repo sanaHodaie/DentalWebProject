@@ -20,6 +20,20 @@ try {
   const html = renderToString(React.createElement(App));
   if (!html.includes("لبخندی") || !html.includes("doctor.webp"))
     throw Error("Missing page content");
+  for (const hash of ["#/about", "#/contact"]) {
+    globalThis.window = { location: { hash } };
+    const page = renderToString(React.createElement(App));
+    if (
+      !page.includes(`href="${hash}" aria-current="page"`) ||
+      !page.includes("site-footer") ||
+      !page.includes("clinic-angle-right.webp") ||
+      !page.includes("clinic-angle-lounge.webp")
+    )
+      throw Error(`Incomplete internal page: ${hash}`);
+    if ((page.match(/aria-current="page"/g) || []).length !== 1)
+      throw Error(`Multiple active navigation links: ${hash}`);
+  }
+  delete globalThis.window;
   console.log(
     "PASS: App renders without ReferenceError; hero and image markup present.",
   );

@@ -86,7 +86,7 @@ header {
   @apply [font-size:15px];
   @apply font-semibold;
 }
-.hero header nav a:first-child {
+.hero header nav a.nav-active {
   @apply [color:#248c9e];
   @apply pb-[8px];
 }
@@ -871,7 +871,7 @@ header {
   @apply [transform-origin:right];
   @apply [transition:transform_0.25s];
 }
-.hero header nav a:first-child .nav-label::after,
+.hero header nav a.nav-active .nav-label::after,
 .hero header nav a:hover .nav-label::after {
   @apply [transform:scaleX(1)];
 }

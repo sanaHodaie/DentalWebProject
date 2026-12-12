@@ -24,21 +24,9 @@ export default function AboutSection({ onBook }) {
             تخصصی، تکنولوژی روز و محیطی آرام، خدمات جامع دندانپزشکی را با
             بالاترین استانداردهای درمانی ارائه می‌دهد.
           </p>
-          <details className="about-more">
-            <summary>
-              <span dir="ltr" aria-hidden="true">
-                ›
-              </span>{" "}
-              بیشتر درباره ما
-            </summary>
-            <p>
-              از اولین مشاوره تا پایان درمان در کنار شما هستیم و برای انتخاب
-              مسیر درمان متناسب با نیازتان به شما کمک می‌کنیم.
-            </p>
-            <button type="button" onClick={onBook}>
-              دریافت مشاوره
-            </button>
-          </details>
+          <a className="about-full-link" href="#/about">
+            بیشتر درباره ما <span aria-hidden="true">←</span>
+          </a>
         </div>
       </article>
       <aside className="about-profile" aria-labelledby="about-doctor">
